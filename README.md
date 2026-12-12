@@ -22,7 +22,7 @@ Open `index.html` in any browser. No build step or server needed.
 
 ## Team
 
-Built as a university team project under Dr. Tarek Soliman, with TA Mariam Hani.
+Built as a university team project under Dr. Tarek Soliman, with TA Mariam Hany.
 
 ## Tech Stack
 
